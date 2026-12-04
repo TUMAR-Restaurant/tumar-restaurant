@@ -23,7 +23,7 @@ Worker «tumar-api» + база D1 «tumar». Старый вариант на S
   3. Settings → Bindings → Add binding → D1 database → имя DB → база tumar.
   4. В index.html и admin.html (блок «НАСТРОЙКИ» / const CFG) указать адрес Worker в api.
 
-АДМИНКА: https://tumar-restaurant.github.io/admin.html
+АДМИНКА: https://tumar-restaurant.github.io/tumar-restaurant/admin.html
   • Заявки с сайта (банкет / столик, блюда и сумма), подтвердить / отменить, заметки,
     кнопки «Позвонить» и WhatsApp. Подтверждённый банкет закрывает дату на сайте.
   • Календарь, «Закрыть дату», «Бронь вручную», выгрузка в Excel.
